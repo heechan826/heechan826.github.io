@@ -23,8 +23,9 @@ header.top div,main,footer{max-width:1160px;margin:0 auto;padding-inline:max(20p
 header.top div{display:flex;justify-content:space-between;align-items:center;height:60px}
 header.top b{font-size:18px;color:var(--ink)}
 header.top nav a{color:var(--ink);font-weight:500;padding:10px 0;border-bottom:2px solid var(--accent)}
-.side{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;text-align:center;padding:8px 4px 24px}
-.photo{width:168px;height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;display:block;margin:0 auto 18px;background:var(--soft)}
+.side{position:sticky;top:80px;align-self:start;max-height:calc(100vh - 92px);overflow:auto;scrollbar-width:none;text-align:center;padding:4px 4px 16px}
+.side::-webkit-scrollbar{display:none}
+.photo{width:150px;height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;display:block;margin:0 auto 14px;background:var(--soft)}
 h1{font-size:27px;line-height:1.15;margin:0 0 4px;letter-spacing:-.01em}
 .alt{color:var(--muted);font-size:15px;margin:0 0 8px}
 .role{font-size:16.5px;font-weight:600;margin:0}
@@ -33,9 +34,9 @@ h1{font-size:27px;line-height:1.15;margin:0 0 4px;letter-spacing:-.01em}
 .links a{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:8px;color:var(--ink)}
 .links a:hover{background:var(--soft);text-decoration:none}
 .links svg{width:20px;height:20px}
-.toc{margin:22px 0 0;text-align:left}
+.toc{margin:18px 0 0;text-align:left}
 .toc ul{list-style:none;margin:0 0 0 22px;padding:0;border-left:1px solid var(--line)}
-.toc a{display:block;padding:5px 12px;margin-left:-1px;border-left:2px solid transparent;color:var(--muted);font-size:14.5px}
+.toc a{display:block;padding:4px 12px;margin-left:-1px;border-left:2px solid transparent;color:var(--muted);font-size:14.5px}
 .toc a:hover{color:var(--ink);text-decoration:none}
 .toc a.on{color:var(--ink);font-weight:600;border-left-color:var(--accent)}
 main{display:grid;grid-template-columns:260px minmax(0,1fr);gap:64px;padding-top:28px}
@@ -98,7 +99,7 @@ main{display:block;padding-top:8px}
 
 <main id="top">
 <aside class="side">
-  <img class="photo" src="img/profile.jpg" alt="Hee-Chan Kim" width="168" height="168">
+  <img class="photo" src="img/profile.jpg" alt="Hee-Chan Kim" width="150" height="150">
     <h1>Hee-Chan Kim</h1>
     <p class="alt">김희찬</p>
     <p class="role">AI Engineer</p>
