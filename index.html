@@ -175,7 +175,7 @@ const exp=[
   ["Document Parser for GenOS","Feb. 2026 – July 2026","Built a synthetic table dataset generation pipeline for VLM-based table structure recognition, and integrated HWP/HWPX parsing into the in-house GenAI platform."],
   ["LLM guardrails and PII masking for GenOS","Feb. 2026 – July 2026","Built an evaluation pipeline for guardrail models and worked on evaluating a KcBERT-based PII masking model."]]},
  {o:"INTERX",img:"img/interx.png",d:"May 2024 – July 2025",r:"Researcher, Gen AI Team",p:"Seoul, Korea",svc:"May 2024 – July 2025",x:[
-  ["Document AI for manufacturing documents","Sep. 2024 – July 2025","Improved YOLO-based layout detection (mAP 0.65 to 0.90), trained Korean and English OCR models, developed reading-order and caption-matching algorithms, and built the FastAPI backend. Released as a product in Aug. 2025."],
+  ["Document AI for manufacturing documents","Sep. 2024 – July 2025","Improved YOLO-based layout detection (mAP 0.65 to 0.90), trained Korean and English OCR models, developed reading-order and caption-matching algorithms, and built the FastAPI backend. Released as a product in Aug. 2025.","https://interxlab.com/products/gen/document.php"],
   ["Safety AI for worker safety monitoring","May 2024 – Sep. 2024","Replaced the YOLO person detector with RT-DETR and added BLIP-2 captioning with DistilBERT caption classification (normal, injury, fire) to flag hazardous situations through Telegram alerts."]]}
 ];
 const rexp=[
@@ -214,7 +214,7 @@ const awards=[
  ["2019 Fall","Tuition Scholarship","Kyungwon Cultural Foundation"]
 ];
 const $=id=>document.getElementById(id);
-const ent=e=>`<div class="entry"><img class="logo" src="${esc(e.img)}" alt="${esc(e.o)} logo" width="56" height="56"><div><div class="row"><b>${esc(e.o)}</b><span>${esc(e.d)}</span></div><p class="sub">${esc(e.r)}</p><p class="org">${esc(e.p)}</p><ul>${e.x.map(([n,d,t])=>`<li>${n?`<b>${esc(n)}</b> (${esc(d)}): `:""}${esc(t)}</li>`).join("")}</ul>${e.svc?`<p class="svc">Served as <b>Expert Research Personnel</b> in Korea’s alternative military service (${esc(e.svc)}).</p>`:""}</div></div>`;
+const ent=e=>`<div class="entry"><img class="logo" src="${esc(e.img)}" alt="${esc(e.o)} logo" width="56" height="56"><div><div class="row"><b>${esc(e.o)}</b><span>${esc(e.d)}</span></div><p class="sub">${esc(e.r)}</p><p class="org">${esc(e.p)}</p><ul>${e.x.map(([n,d,t,u])=>`<li>${n?`<b>${u?`<a href="${esc(u)}">${esc(n)}</a>`:esc(n)}</b> (${esc(d)}): `:""}${esc(t)}</li>`).join("")}</ul>${e.svc?`<p class="svc">Served as <b>Expert Research Personnel</b> in Korea’s alternative military service (${esc(e.svc)}).</p>`:""}</div></div>`;
 $("exp").innerHTML=exp.map(ent).join("");
 $("rexp").innerHTML=rexp.map(ent).join("");
 $("edu").innerHTML=edu.map(ent).join("");
